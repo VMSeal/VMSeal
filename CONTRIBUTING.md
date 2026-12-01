@@ -1,10 +1,8 @@
 
 # Contribution Guide
 
-First off, **thank you** for reading this document and considering contributing; *it really helps me out!*  
-As usual this documents outlines what guidelines to follow, etc.
-
-So, before submitting a PR, please read this first, and I'll thank you twice!
+Thanks for contributing to VMSeal!  
+Before submitting a PR, please read through this document.
 
 ## Prerequisites
 
