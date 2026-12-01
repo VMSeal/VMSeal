@@ -32,7 +32,7 @@ struct ActionState {
 enum Constant {
     static var source: Installer.Source = Installer.Source(
         iso: URL(string: "https://images.vmseal.org/vmseal.iso")!,
-        checksum: SHA256Sum("a9380c9b3e516d19cc9aed048044bce2d345854e2c9ebced755d67c04e4f7247"),
+        checksum: SHA256Sum("aa02f9c65b8ce5fdc8d389b425b29ef8324550c42fae1e071e8e4c8e09b1307b"),
         filename: "vmseal.iso"
     )
 }
