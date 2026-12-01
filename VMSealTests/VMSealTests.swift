@@ -119,8 +119,6 @@ extension VMSealTests {
             #expect(vm.config.vCPUs == expectedCPUCount)
             #expect(vm.config.name == expectedName)
             
-            // This is to rule out certain regressions in the coordination logic
-            // when running a VM which coordinates with the guest.
             #expect(vm.config.isFirstBoot == true)
         }
     }
