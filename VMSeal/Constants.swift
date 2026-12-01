@@ -24,11 +24,6 @@ enum Sheet: String, Identifiable {
     }
 }
 
-struct ActionState {
-    var active: Bool
-    var target: VM?
-}
-
 enum Constant {
     static var source: Installer.Source = Installer.Source(
         iso: URL(string: "https://images.vmseal.org/vmseal.iso")!,
