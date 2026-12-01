@@ -49,6 +49,8 @@ extension Double {
         return converted
     }
     
+    // Perhaps redundant as we don't support 32-bit platforms?
+    // See: https://docs.swift.org/latest/documentation/the-swift-programming-language/thebasics#Int
     var asInt64: Int64 {
         guard let converted = Int64(exactly: self.rounded()) else {
             return Int64(0)
