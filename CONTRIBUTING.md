@@ -1,10 +1,8 @@
 
 # Contribution Guide
 
-First off, **thank you** for reading this document and considering contributing; *it really helps me out!*  
-As usual this documents outlines what guidelines to follow, etc.
-
-So, before submitting a PR, please read this first, and I'll thank you twice!
+Thanks for contributing to VMSeal!  
+Before submitting a PR, please read through this document.
 
 ## Prerequisites
 
@@ -20,13 +18,17 @@ You need the following tools to contribute:
 Open issues for anything you're concerned about; including questions.  
 Though many projects separate Q&A from issues, here they're allowed.  
 
-**IMPORTANT:** Do not open issues for security problems (unless low-impact).  
-Instead, email them to Axel Karlsson's git commit address with [this key](https://keys.openpgp.org/vks/v1/by-fingerprint/A3CB58E056F7B68A0746EC122AF6C2AC87667D6D).
+**IMPORTANT:** Do not open issues for high-severity security problems.  
+Instead, please email them to [git@axelkarlsson.se](mailto:git@axelkarlsson.se) with [this PGP key](https://keys.openpgp.org/vks/v1/by-fingerprint/A3CB58E056F7B68A0746EC122AF6C2AC87667D6D).
 
 ### Submitting PRs
 
-All PRs should've been tested, at least interactively, and with unit-tests (**if applicable**).  
-Write code preferably in Swift, and not in C, since Swift is a memory-safe language.
+All PRs should've been tested, at least interactively, and with unit-tests, if any.  
+Always write code in Swift unless you have a **very** good reason not to.  
+**Never** include third-party dependencies, as that is a supply-chain attack waiting to happen.  
+The `unsafe` keyword should be used sparingly.
+
+#### LLM usage policy
 
 Any source code submitted **must NOT** have been authored by LLMs.  
 Using LLM "agents" are not permitted either.
@@ -35,4 +37,4 @@ In other words, do not even consider submitting slop; it won't get you anywhere.
 
 ## Contact
 
-Please contact the project lead (Axel Karlsson) on [Mastodon](https://mastodon.social/@axelkarlsson).
+You may find up-to-date contact methods to VMSeal's lead developer on [his GitHub profile](https://github.com/0xdefoliate).
