@@ -12,6 +12,16 @@
 		8B7825052F72E44000F8B47E /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 8B7825042F72E44000F8B47E /* .gitignore */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		AE7044BF30BF3ACD0073F1E7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8B03A52F2F3E1E0C0059684C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B03A5362F3E1E0D0059684C;
+			remoteInfo = VMSeal;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		8B03A5372F3E1E0D0059684C /* VMSeal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VMSeal.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B0D2EF22F72E6CD00C47906 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
@@ -19,12 +29,18 @@
 		8B7825042F72E44000F8B47E /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		8BB4721C2F7D916F004A47FF /* CONTRIBUTING.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CONTRIBUTING.md; sourceTree = "<group>"; };
 		8BBC4A412F6DF68800574C2F /* VMSeal.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VMSeal.entitlements; sourceTree = "<group>"; };
+		AE7044BB30BF3ACD0073F1E7 /* VMSealTests.app */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VMSealTests.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		8B03A5392F3E1E0D0059684C /* VMSeal */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = VMSeal;
+			sourceTree = "<group>";
+		};
+		AE7044BC30BF3ACD0073F1E7 /* VMSealTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VMSealTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -35,6 +51,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				8B3536452F3E216700751C38 /* Virtualization.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE7044B830BF3ACD0073F1E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -49,6 +72,7 @@
 				8B7825042F72E44000F8B47E /* .gitignore */,
 				8BBC4A412F6DF68800574C2F /* VMSeal.entitlements */,
 				8B03A5392F3E1E0D0059684C /* VMSeal */,
+				AE7044BC30BF3ACD0073F1E7 /* VMSealTests */,
 				8B3536432F3E216700751C38 /* Frameworks */,
 				8B03A5382F3E1E0D0059684C /* Products */,
 			);
@@ -58,6 +82,7 @@
 			isa = PBXGroup;
 			children = (
 				8B03A5372F3E1E0D0059684C /* VMSeal.app */,
+				AE7044BB30BF3ACD0073F1E7 /* VMSealTests.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,6 +120,29 @@
 			productReference = 8B03A5372F3E1E0D0059684C /* VMSeal.app */;
 			productType = "com.apple.product-type.application";
 		};
+		AE7044BA30BF3ACD0073F1E7 /* VMSealTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE7044C330BF3ACD0073F1E7 /* Build configuration list for PBXNativeTarget "VMSealTests" */;
+			buildPhases = (
+				AE7044B730BF3ACD0073F1E7 /* Sources */,
+				AE7044B830BF3ACD0073F1E7 /* Frameworks */,
+				AE7044B930BF3ACD0073F1E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AE7044C030BF3ACD0073F1E7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AE7044BC30BF3ACD0073F1E7 /* VMSealTests */,
+			);
+			name = VMSealTests;
+			packageProductDependencies = (
+			);
+			productName = VMSealTests;
+			productReference = AE7044BB30BF3ACD0073F1E7 /* VMSealTests.app */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -103,12 +151,16 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				CLASSPREFIX = VMSeal;
-				LastSwiftUpdateCheck = 2620;
+				LastSwiftUpdateCheck = 2720;
 				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					8B03A5362F3E1E0D0059684C = {
 						CreatedOnToolsVersion = 26.2;
 						LastSwiftMigration = 2620;
+					};
+					AE7044BA30BF3ACD0073F1E7 = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = 8B03A5362F3E1E0D0059684C;
 					};
 				};
 			};
@@ -129,6 +181,7 @@
 			projectRoot = "";
 			targets = (
 				8B03A5362F3E1E0D0059684C /* VMSeal */,
+				AE7044BA30BF3ACD0073F1E7 /* VMSealTests */,
 			);
 		};
 /* End PBXProject section */
@@ -143,6 +196,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AE7044B930BF3ACD0073F1E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -153,7 +213,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AE7044B730BF3ACD0073F1E7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AE7044C030BF3ACD0073F1E7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8B03A5362F3E1E0D0059684C /* VMSeal */;
+			targetProxy = AE7044BF30BF3ACD0073F1E7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		8B03A5562F3E1E0F0059684C /* Debug */ = {
@@ -477,6 +552,46 @@
 			};
 			name = Release;
 		};
+		AE7044C130BF3ACD0073F1E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.vmseal.VMSealTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VMSeal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VMSeal";
+			};
+			name = Debug;
+		};
+		AE7044C230BF3ACD0073F1E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.vmseal.VMSealTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VMSeal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VMSeal";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -494,6 +609,15 @@
 			buildConfigurations = (
 				8B03A5592F3E1E0F0059684C /* Debug */,
 				8B03A55A2F3E1E0F0059684C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AE7044C330BF3ACD0073F1E7 /* Build configuration list for PBXNativeTarget "VMSealTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE7044C130BF3ACD0073F1E7 /* Debug */,
+				AE7044C230BF3ACD0073F1E7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
