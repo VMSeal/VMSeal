@@ -37,4 +37,4 @@ In other words, do not even consider submitting slop; it won't get you anywhere.
 
 ## Contact
 
-Please contact the project lead (Axel Karlsson) on [Mastodon](https://mastodon.social/@axelkarlsson).
+You may find up-to-date contact methods to VMSeal's lead developer on [his GitHub profile](https://github.com/0xdefoliate).
