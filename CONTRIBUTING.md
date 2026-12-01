@@ -23,8 +23,12 @@ Instead, please email them to [git@axelkarlsson.se](mailto:git@axelkarlsson.se) 
 
 ### Submitting PRs
 
-All PRs should've been tested, at least interactively, and with unit-tests (**if applicable**).  
-Write code preferably in Swift, and not in C, since Swift is a memory-safe language.
+All PRs should've been tested, at least interactively, and with unit-tests, if any.  
+Always write code in Swift unless you have a **very** good reason not to.  
+**Never** include third-party dependencies, as that is a supply-chain attack waiting to happen.  
+The `unsafe` keyword should be used sparingly.
+
+#### LLM usage policy
 
 Any source code submitted **must NOT** have been authored by LLMs.  
 Using LLM "agents" are not permitted either.
