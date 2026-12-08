@@ -27,7 +27,7 @@ enum Sheet: String, Identifiable {
 enum Constant {
     static var source: Installer.Source = Installer.Source(
         iso: URL(string: "https://images.vmseal.org/vmseal.iso")!,
-        checksum: SHA256Sum("aa02f9c65b8ce5fdc8d389b425b29ef8324550c42fae1e071e8e4c8e09b1307b"),
+        checksum: SHA256Sum("8849bec4eb06da58ce9320641fe0c6870a396ee434b44e6bfda76d215d8f9789"),
         filename: "vmseal.iso"
     )
 }
